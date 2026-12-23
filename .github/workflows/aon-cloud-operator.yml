@@ -1,0 +1,23 @@
+name: AON Cloud Operator
+on:
+  schedule:
+    - cron: "51 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  operator:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: AON status checks
+        run: |
+          set -u
+          date -u +%Y-%m-%dT%H:%M:%SZ
+          curl -sS -m 15 -o /dev/null -w "home %{http_code}\n" https://allornothin.netlify.app
+          curl -sS -m 15 -o /dev/null -w "intake %{http_code}\n" "https://allornothin.netlify.app/intake?program=AON-988-001"
+          curl -sS -m 15 https://allornothin.netlify.app/api/intake-health; echo
+          curl -sS -m 15 https://muddy-hat-92e4.jaymuller2323.workers.dev/health; echo
+          dig +short all-ornothin.com || true
+          dig +short allornothin.org || true
+          ls -la
