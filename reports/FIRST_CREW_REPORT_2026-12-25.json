@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-12-25T12:13:00Z",
+  "company": "All Or Nothin LLC",
+  "primary_domain": "all-ornothin.com",
+  "contact_named": "hello@all-ornothin.com",
+  "sender_active": "jayride306@gmail.com (until DNS MX/SPF/DKIM/DMARC records land)",
+  "core_roster_count": 11,
+  "core_roster": ["JAI","LAI","AAI","SAI","MAI","NAI","TAI","DAI","TRINITY","NOVA","SENTINEL"],
+  "excluded": ["ZAI"],
+  "pm2_status": "37/37 online (22 AI, 12 apps, 3 payment/guard)",
+  "confirmed_buyer_replies": 0,
+  "latest_real_reply": "Bush Foundation decline (2026-12-24)",
+  "new_bounces": ["bpatrick@medicalalley.org (550 5.4.1 blocked, suppressed)"],
+  "stripe_payment_proof": "none in last 7 days",
+  "pending_bounce_window": {
+    "capital_batch_2": 6,
+    "replacements_active": 4,
+    "delayed_hold": 1
+  },
+  "single_next_blocker": "DNS route for all-ornothin.com (unlock IONOS or transfer out for wildcard CNAME + MX/SPF/DKIM/DMARC)"
+}
